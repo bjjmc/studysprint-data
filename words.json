@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "word": "abandon",
+    "meaning": "放弃；抛弃",
+    "example": "He abandoned the plan.",
+    "difficulty": "medium",
+    "category": "academic"
+  },
+  {
+    "id": 2,
+    "word": "achieve",
+    "meaning": "实现；达成",
+    "example": "She achieved her goal.",
+    "difficulty": "easy",
+    "category": "academic"
+  },
+  {
+    "id": 3,
+    "word": "analyze",
+    "meaning": "分析",
+    "example": "We analyze the data carefully.",
+    "difficulty": "medium",
+    "category": "academic"
+  },
+  {
+    "id": 4,
+    "word": "approach",
+    "meaning": "方法；接近",
+    "example": "This approach works well.",
+    "difficulty": "medium",
+    "category": "academic"
+  },
+  {
+    "id": 5,
+    "word": "benefit",
+    "meaning": "益处；好处",
+    "example": "Reading has many benefits.",
+    "difficulty": "easy",
+    "category": "daily"
+  }
+]
