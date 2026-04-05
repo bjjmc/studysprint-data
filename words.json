@@ -38,5 +38,125 @@
     "example": "Reading has many benefits.",
     "difficulty": "easy",
     "category": "daily"
+  },
+  {
+    "id": 6,
+    "word": "concept",
+    "meaning": "概念",
+    "example": "The concept is easy to understand.",
+    "difficulty": "medium",
+    "category": "academic"
+  },
+  {
+    "id": 7,
+    "word": "create",
+    "meaning": "创造",
+    "example": "They created a new system.",
+    "difficulty": "easy",
+    "category": "daily"
+  },
+  {
+    "id": 8,
+    "word": "develop",
+    "meaning": "发展；开发",
+    "example": "The company develops apps.",
+    "difficulty": "medium",
+    "category": "tech"
+  },
+  {
+    "id": 9,
+    "word": "environment",
+    "meaning": "环境",
+    "example": "We must protect the environment.",
+    "difficulty": "medium",
+    "category": "academic"
+  },
+  {
+    "id": 10,
+    "word": "feature",
+    "meaning": "特征；功能",
+    "example": "This app has many useful features.",
+    "difficulty": "easy",
+    "category": "tech"
+  },
+  {
+    "id": 11,
+    "word": "function",
+    "meaning": "功能；函数",
+    "example": "This function calculates the result.",
+    "difficulty": "medium",
+    "category": "tech"
+  },
+  {
+    "id": 12,
+    "word": "improve",
+    "meaning": "提高；改善",
+    "example": "Practice improves your skills.",
+    "difficulty": "easy",
+    "category": "daily"
+  },
+  {
+    "id": 13,
+    "word": "method",
+    "meaning": "方法",
+    "example": "This method is very effective.",
+    "difficulty": "medium",
+    "category": "academic"
+  },
+  {
+    "id": 14,
+    "word": "process",
+    "meaning": "过程",
+    "example": "Learning is a gradual process.",
+    "difficulty": "medium",
+    "category": "academic"
+  },
+  {
+    "id": 15,
+    "word": "resource",
+    "meaning": "资源",
+    "example": "Books are valuable resources.",
+    "difficulty": "medium",
+    "category": "academic"
+  },
+  {
+    "id": 16,
+    "word": "system",
+    "meaning": "系统",
+    "example": "The system is working properly.",
+    "difficulty": "easy",
+    "category": "tech"
+  },
+  {
+    "id": 17,
+    "word": "task",
+    "meaning": "任务",
+    "example": "Complete the task on time.",
+    "difficulty": "easy",
+    "category": "daily"
+  },
+  {
+    "id": 18,
+    "word": "update",
+    "meaning": "更新",
+    "example": "The app updates automatically.",
+    "difficulty": "easy",
+    "category": "tech"
+  },
+  {
+    "id": 19,
+    "word": "value",
+    "meaning": "价值",
+    "example": "Education has great value.",
+    "difficulty": "medium",
+    "category": "academic"
+  },
+  {
+    "id": 20,
+    "word": "result",
+    "meaning": "结果",
+    "example": "The result was successful.",
+    "difficulty": "easy",
+    "category": "daily"
   }
 ]
